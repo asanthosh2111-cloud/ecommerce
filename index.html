@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>My E-Commerce</h1>
+    <nav>
+      <button onclick="showPage('home')">Home</button>
+      <button onclick="showPage('products')">Products</button>
+      <button onclick="showPage('orders')">Orders</button>
+      <button onclick="showPage('wishlist')">Wishlist</button>
+      <button onclick="showPage('login')">Login</button>
+      <button onclick="showPage('register')">Register</button>
+      <button onclick="showPage('contact')">Contact Us</button>
+      <button onclick="showPage('about')">About Us</button>
+    </nav>
+  </header>
+
+  <!-- Home Page -->
+  <div id="home" class="page">
+    <h2>Welcome to Our Store!</h2>
+    <p>Shop your favorite items and enjoy amazing deals every day.</p>
+  </div>
+
+  <!-- Products Page -->
+  <div id="products" class="page">
+    <h2>Our Products</h2>
+    <div id="productGrid" class="product-grid"></div>
+  </div>
+
+  <!-- Orders Page -->
+  <div id="orders" class="page">
+    <h2>Your Orders</h2>
+    <div id="orderList"></div>
+  </div>
+
+  <!-- Wishlist Page -->
+  <div id="wishlist" class="page">
+    <h2>Your Wishlist</h2>
+    <div id="wishlistList"></div>
+  </div>
+
+  <!-- Login Page -->
+  <div id="login" class="page">
+    <h2>Login</h2>
+    <form id="loginForm" onsubmit="event.preventDefault(); validateForm('login');">
+      <input type="email" id="loginEmail" placeholder="Email" />
+      <input type="password" id="loginPass" placeholder="Password" />
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <!-- Register Page -->
+  <div id="register" class="page">
+    <h2>Register</h2>
+    <form id="registerForm" onsubmit="event.preventDefault(); validateForm('register');">
+      <input type="text" id="regUser" placeholder="Username" />
+      <input type="email" id="regEmail" placeholder="Email" />
+      <input type="password" id="regPass" placeholder="Password" />
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <!-- Contact Page -->
+  <div id="contact" class="page">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" />
+      <input type="email" placeholder="Your Email" />
+      <textarea placeholder="Your Message"></textarea>
+      <button>Send Message</button>
+    </form>
+  </div>
+
+  <!-- About Page -->
+  <div id="about" class="page">
+    <h2>About Us</h2>
+    <p>We are an online shopping portal providing high-quality gadgets, electronics, and accessories with great offers.</p>
+  </div>
+
+  <div id="errors"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
